@@ -1,0 +1,171 @@
+.expense-container {
+  margin: 0 auto;
+  margin-top: 50px;
+  max-width: 1124px;
+  box-shadow: 0px 0px 10px 0 rgba(0, 0, 0, 0.15);
+  padding: 20px;
+}
+
+/* TABLE GRID */
+
+.expenseList-container {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 10px;
+}
+
+/* SEARCH */
+
+.search-box-expenselist {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.search-expense {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.expense-select,
+.search-expense-input {
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.search-expense-input {
+  padding: 6px 8px;
+  width: 200px;
+}
+
+/* HEADER */
+
+.bg-list {
+  padding: 10px 5px;
+  color: #fff;
+  border-top-right-radius: 11px;
+  border-top-left-radius: 11px;
+  background-color: rgb(13, 88, 248);
+}
+
+.expense-header {
+  padding: 10px 0;
+  font-size: 24px;
+}
+
+/* LIST */
+
+.expense-list {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.15);
+  padding: 10px 0;
+  list-style: none;
+  align-items: center;
+}
+
+/* BUTTON */
+
+.btn {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.bg-btn-1 {
+  background-color: orangered;
+  color: #fff;
+}
+
+.bg-btn-2 {
+  background-color: #f4a460;
+  color: #fff;
+}
+
+.bg-btn-3 {
+  background-color: rgb(13, 88, 248);
+  color: #fff;
+}
+
+/* TOTAL SECTION */
+
+.bottom-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.total {
+  font-size: 18px;
+}
+
+.no-data {
+  text-align: center;
+  margin: 30px 0;
+}
+
+/* ======================= */
+/* 📱 TABLET RESPONSIVE */
+/* ======================= */
+
+@media (max-width: 768px) {
+  .expenseList-container {
+    grid-template-columns: repeat(4, 1fr);
+    font-size: 14px;
+  }
+
+  .search-expense-input {
+    width: 150px;
+  }
+
+  .expense-header {
+    font-size: 20px;
+  }
+}
+
+/* ======================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ======================= */
+
+@media (max-width: 480px) {
+  .expenseList-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .search-box-expenselist {
+    flex-direction: column;
+    /* align-items: flex-start; */
+  }
+
+  .search-expense,
+  .expense-select {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-expense-input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .bottom-box {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

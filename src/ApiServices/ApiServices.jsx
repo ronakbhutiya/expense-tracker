@@ -1,0 +1,1 @@
+export const  API_URL='https://69730eb6b5f46f8b5825ff7c.mockapi.io/expenseslist'

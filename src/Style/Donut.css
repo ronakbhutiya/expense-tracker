@@ -1,0 +1,28 @@
+.container {
+  max-width: 1124px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.donut {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .donut {
+    z-index: -1;
+    max-width: 400px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .donut {
+    max-width: 300px;
+    z-index: -1;
+  }
+}

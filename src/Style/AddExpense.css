@@ -1,0 +1,67 @@
+.add-expense-section {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.addExpense-form {
+    box-shadow: 0px 0px 10px 0 rgba(0, 0, 0, .15);
+    padding: 25px;
+    width: 400px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.add-input-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+.addExpense-heading {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.add-input-box .input input {
+    border-radius: 6px;
+    width: 100%;
+    padding: 14px;
+    outline: none;
+    border: 1px solid rgba(0, 0, 0, .15);
+
+}
+
+.add-expense-select {
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 6px;
+    outline: none;
+    padding: 14px;
+    border: 1px solid rgba(0, 0, 0, .15);
+
+}
+
+.add-expense-btn{
+        background-color: rgb(13, 88, 248);
+border: none;
+outline: none;
+padding: 10px;
+font-weight: 500;
+font-size: 16px;
+color: #fff;
+margin-top: 20px;
+border-radius: 6px;
+cursor: pointer;
+}
+.expense-catagory{
+    margin: 10px 0;
+}

@@ -1,0 +1,129 @@
+nav {
+  background-color: rgb(13, 88, 248);
+}
+
+.nav-bar {
+  margin: 0 auto;
+  max-width: 1124px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  position: relative;
+}
+
+.logo {
+  color: #fff;
+}
+
+/* MENU */
+
+.nav-li {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-link.active {
+  background: #f4a460;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: #000;
+}
+
+/* USER */
+
+.logout-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logout-btn {
+  background: #f4a460;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-profile-icon {
+  font-size: 18px;
+  padding: 10px;
+  color: #fff;
+  height: 38px;
+  width: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  background: #f4a460;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* MOBILE USER */
+
+.mobile-user {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* HAMBURGER */
+
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .nav-li {
+    gap: 15px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-li {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: rgb(13, 88, 248);
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    display: none;
+  }
+
+  .nav-li.active {
+    display: flex;
+  }
+
+  .desktop-user {
+    display: none;
+  }
+
+  .mobile-user {
+    display: flex;
+  }
+}

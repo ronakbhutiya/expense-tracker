@@ -1,0 +1,148 @@
+.login-container {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* LEFT SIDE */
+
+.expense-tracker-img {
+  background-color: pink;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.expense-tracker-img img {
+  width: 80%;
+  max-width: 400px;
+}
+
+/* RIGHT SIDE */
+
+.right-content {
+  background-color: rgb(205, 228, 229);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.right-login-content {
+  border-radius: 11px;
+  background-color: #fff;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 450px;
+}
+
+/* HEADER */
+
+.login-header {
+  padding: 30px 0 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.login-icon {
+  font-size: 30px;
+  color: orange;
+}
+
+.login-primary {
+  color: rgb(0, 55, 255);
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* FORM */
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 40px;
+}
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 15px 5px;
+  outline: none;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+/* BUTTON */
+
+.btn-singIn button {
+  width: 100%;
+  font-weight: 700;
+  border: none;
+  background-color: #f4a460;
+  font-size: 14px;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* TEXT */
+
+.header-left {
+  font-size: 38px;
+  text-align: center;
+}
+
+.text-left {
+  font-size: 18px;
+  margin-top: 10px;
+  text-align: center;
+  color: #666;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* TABLET */
+/* ===================== */
+
+@media (max-width: 900px) {
+  .login-container {
+    grid-template-columns: 1fr;
+  }
+
+  .expense-tracker-img {
+    display: none;
+  }
+}
+
+/* ===================== */
+/* MOBILE */
+/* ===================== */
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 25px;
+  }
+
+  .header-left {
+    font-size: 28px;
+  }
+
+  .text-left {
+    font-size: 16px;
+  }
+}
