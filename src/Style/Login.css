@@ -65,7 +65,6 @@
 .login-form {
   display: flex;
   flex-direction: column;
-  gap: 25px;
   padding: 40px;
 }
 
@@ -123,9 +122,14 @@
   .login-container {
     grid-template-columns: 1fr;
   }
-
+  .left-content {
+    display: none;
+  }
   .expense-tracker-img {
     display: none;
+  }
+  .login-form {
+    gap: 0;
   }
 }
 
@@ -137,11 +141,18 @@
   .login-form {
     padding: 25px;
   }
-
+  .login-header h1 {
+    font-size: 25px;
+  }
   .header-left {
     font-size: 28px;
   }
-
+  .login-primary {
+    font-size: 20px;
+  }
+  .btn-singIn button {
+    padding: 10px;
+  }
   .text-left {
     font-size: 16px;
   }
